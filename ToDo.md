@@ -1,5 +1,4 @@
-1. Bug: Categories `20.1` and `21` were ordered incorrectly. Might be a bug in the pattern.
-1. Support different file type: note, meeting, tasks. Each type should be indicated in the JDex through coloring or other indicators.
+1. Support different file type: note, meeting, tasks. Each type should be indicated in the JDex through custom css highlighting/coloring.
 
 BELOW THE LINE
 
