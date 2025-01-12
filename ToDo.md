@@ -1,4 +1,5 @@
 1. Support different file type: note, meeting, tasks. Each type should be indicated in the JDex through custom css highlighting/coloring.
+1. Bug: Fix wikilinks doesn't work when there are headings in the wikilink. Look at the doc to ensure I am not missing any other edge cases.
 
 BELOW THE LINE
 
